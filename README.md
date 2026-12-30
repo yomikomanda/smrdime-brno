@@ -4,7 +4,7 @@
 ------------
 
 
-##### Web není na internetu, proto je potřeba ho spustit lokálně.### Web není na internetu, proto je potřeba ho spustit lokálně.
+##### Web není na internetu, proto je potřeba ho spustit lokálně.
 
 ### Jak seskládat aplikaci
 1. <img width="901" height="372" alt="image" src="https://github.com/user-attachments/assets/a672b116-6909-4b0b-969e-e9adf28eb5c7" />
