@@ -6,6 +6,23 @@
 
 ##### Web není na internetu, proto je potřeba ho spustit lokálně.### Web není na internetu, proto je potřeba ho spustit lokálně.
 
+### Jak seskládat aplikaci
+1. <img width="901" height="372" alt="image" src="https://github.com/user-attachments/assets/a672b116-6909-4b0b-969e-e9adf28eb5c7" />
+
+2. <img width="344" height="611" alt="image" src="https://github.com/user-attachments/assets/eac78ced-6bda-4d13-a212-0d4cbe2f861b" />
+
+3. <img width="623" height="461" alt="image" src="https://github.com/user-attachments/assets/b7e5d156-fd28-47a5-94dd-7579b6791e6d" />
+
+4. <img width="932" height="366" alt="image" src="https://github.com/user-attachments/assets/080364fa-4138-45d5-bf2e-bfd246072ba5" />
+
+5. <img width="1295" height="742" alt="image" src="https://github.com/user-attachments/assets/45ca7224-3d07-413b-81d3-82d175de0435" />
+
+6. <img width="1274" height="543" alt="image" src="https://github.com/user-attachments/assets/f2bee4ac-bdfb-4178-85a1-b6aa4f0c4379" />
+
+7. <img width="1246" height="668" alt="image" src="https://github.com/user-attachments/assets/44910422-c365-48b2-8d46-119be90655a2" />
+
+8. Pokračuj spuštěním serveru v dalším tutoriálu
+
 ### ⚠️ DŮLEŽITÉ - Pro funkčnost serveru je potřeba mít nainstalovaný nejnovější Python🐍
 
 - **start localhost.cmd** - Spustí místní server pouze na počítači, kde byl spuštěn. Lze se k němu dostat napsáním `localhost:8000` do jakéhokoli prohlížeče
