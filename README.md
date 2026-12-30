@@ -19,7 +19,7 @@
 
 6. <img width="1274" height="543" alt="image" src="https://github.com/user-attachments/assets/f2bee4ac-bdfb-4178-85a1-b6aa4f0c4379" />
 
-7. <img width="1246" height="668" alt="image" src="https://github.com/user-attachments/assets/44910422-c365-48b2-8d46-119be90655a2" />
+7. <img width="1246" height="668" alt="image" src="https://github.com/user-attachments/assets/44910422-c365-48b2-8d46-119be90655a2" /> (Přesuň všechny soubory do složky Latest)
 
 8. Pokračuj spuštěním serveru v dalším tutoriálu
 
