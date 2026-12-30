@@ -1,5 +1,5 @@
 # smrdíme brno
-#### 🚋 Kolik šalin jede v brně *bez klimatizace*?
+#### 🚋 Kolik šalin jede v Brně *bez klimatizace*?
 
 ------------
 
